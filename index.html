@@ -38,6 +38,15 @@ p{margin:0 0 14px;max-width:66ch}
 header{display:grid;gap:14px;padding-bottom:28px;border-bottom:1px solid var(--rule)}
 .role{font-size:1.15rem;color:var(--muted);max-width:60ch}
 .contact{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.95rem}
+.headline{font-family:var(--display);font-size:clamp(1.25rem,3vw,1.5rem);font-weight:600;line-height:1.3;color:var(--ink);margin:-4px 0 0;max-width:40ch;text-wrap:balance}
+.proof{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.proof li{display:grid;gap:2px;padding:12px 14px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 6px 6px 0;min-width:0}
+.proof b{font-family:var(--mono);font-size:1.35rem;font-weight:500;color:var(--ink);line-height:1.2}
+.proof span{font-size:.88rem;color:var(--muted);line-height:1.4}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;font-size:.95rem;margin-top:4px}
+.cta span{color:var(--muted)}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none}
+.btn:hover{opacity:.92}
 .contact span{color:var(--muted)}
 section{padding-block:36px;border-bottom:1px solid var(--rule)}
 section:last-of-type{border-bottom:0}
@@ -53,7 +62,7 @@ figure{margin:0}
 figure img{display:block;width:100%;height:auto;border-radius:4px;background:#fff;border:1px solid var(--rule)}
 figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
 .stack{display:grid;gap:22px}
-.open{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 14px;border:1px solid var(--accent);border-radius:6px;background:var(--accent-soft);font-size:.95rem}
+.open{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 14px;max-width:none;margin:0;border:1px solid var(--accent);border-radius:6px;background:var(--accent-soft);font-size:.95rem}
 .open b{font-weight:600}
 .open a{font-weight:600}
 ol.steps{margin:0;padding-left:1.3em;display:grid;gap:8px;max-width:66ch}
@@ -74,6 +83,7 @@ td.num{font-family:var(--mono);white-space:nowrap}
 .skills ul{margin:0;padding-left:1.1em}
 .fine{font-size:.8rem;color:var(--muted);margin-top:28px}
 @media (max-width:640px){
+  .proof{grid-template-columns:1fr}
   .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cards,.skills{grid-template-columns:1fr}
 }
@@ -84,18 +94,22 @@ td.num{font-family:var(--mono);white-space:nowrap}
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">Finance portfolio</span>
+    <span class="eyebrow">Finance portfolio · The Hague</span>
     <h1>Lara Ziote</h1>
-    <p class="role">MSc Finance graduate with a background in accounting and internal audit. I value companies from their filings, build models that can be checked line by line, and write up what the numbers mean.</p>
-    <div class="contact">
-      <span>The Hague, Netherlands</span>
+    <p class="headline">Finance graduate for financial analysis, controlling and audit roles</p>
+    <p class="role">I build financial models from company filings and check them line by line before anyone relies on the numbers. MSc Finance from Tilburg University, with a bachelor's in accounting and internal auditing.</p>
+    <ul class="proof" aria-label="Highlights">
+      <li><b>60 / 60</b><span>figures in my Ahold Delhaize model tied back to the annual reports</span></li>
+      <li><b>18</b><span>automated checks that flag errors before results are used</span></li>
+      <li><b>40,000</b><span>records reconciled across two databases for my thesis</span></li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="#featured">See the Ahold Delhaize valuation</a>
+      <a href="files/Lara_Ziote_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
       <a href="https://www.linkedin.com/in/lara-ziote" target="_blank" rel="noopener">LinkedIn</a>
       <span id="mail">laraziote@gmail.com</span>
     </div>
-    <div class="open">
-      <span><b>Open to entry-level roles</b> in financial analysis, controlling, fund administration and audit · available now</span>
-      <a href="files/Lara_Ziote_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-    </div>
+    <p class="open"><span><b>Available now.</b> Open to entry-level roles in financial analysis, controlling, fund administration and audit. Orientation year (zoekjaar) permit, so no sponsorship is needed to start.</span></p>
   </header>
 
   <section aria-labelledby="featured">

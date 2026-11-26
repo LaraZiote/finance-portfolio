@@ -35,7 +35,6 @@ A segment-based discounted cash flow valuation of Ahold Delhaize, built from the
 - `files/Ahold_Delhaize_Equity_Research_Note.pdf`: 6-page research note
 - `files/Ahold_Delhaize_DCF.xlsx`: 13-sheet model (Summary, Inputs, History, FY2026E, WACC, DCF, Sensitivity, Monte Carlo, Reverse DCF, Comps, Results check, Checks, Sources)
 - `files/monte_carlo.py`: reads the model, reproduces the base case, then runs 10,000 simulations (`python monte_carlo.py Ahold_Delhaize_DCF.xlsx results.json chart.png`; needs numpy, openpyxl, matplotlib)
-- `files/Lara_Ziote_CV.pdf`: CV
 - `assets/`: charts used on the site and in the note
 
 ### Method

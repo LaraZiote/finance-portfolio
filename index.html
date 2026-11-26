@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lara Ziote, Finance Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Finance portfolio of Lara Ziote, MSc Finance: equity research, valuation and data work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column; the featured project reads like a research note's first page (key-data strip, view, exhibits). */
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --ink:#14202e; --muted:#566578; --rule:#d7dee7;
+  --accent:#1f3a5f; --accent-soft:#e6edf5; --pos:#1d7a4c; --neg:#b3402f;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1621; --surface:#152131; --ink:#e6ecf3; --muted:#9aabbe; --rule:#2a3a4e;
+  --accent:#8fb4e3; --accent-soft:#1c2c41; --pos:#5cc08b; --neg:#ec8a7a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1621; --surface:#152131; --ink:#e6ecf3; --muted:#9aabbe; --rule:#2a3a4e;
+  --accent:#8fb4e3; --accent-soft:#1c2c41; --pos:#5cc08b; --neg:#ec8a7a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;margin:0}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 56px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(2.3rem,6vw,3.4rem);font-weight:700;letter-spacing:-0.01em}
+h2{font-size:1.75rem;font-weight:600;margin-bottom:12px}
+h3{font-size:1.2rem;font-weight:600;margin-bottom:8px}
+p{margin:0 0 14px;max-width:66ch}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+header{display:grid;gap:14px;padding-bottom:28px;border-bottom:1px solid var(--rule)}
+.role{font-size:1.15rem;color:var(--muted);max-width:60ch}
+.contact{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.95rem}
+.contact span{color:var(--muted)}
+section{padding-block:36px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.note{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:28px clamp(16px,4vw,32px);display:grid;gap:22px}
+.note-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:baseline}
+.ticker{font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--accent);border-bottom:1px solid var(--rule)}
+.strip div{padding:12px 10px 12px 0;min-width:0}
+.strip dt{font-size:.78rem;color:var(--muted);line-height:1.3}
+.strip dd{margin:4px 0 0;font-family:var(--mono);font-size:1.35rem;font-weight:500;font-variant-numeric:tabular-nums}
+.strip .pos{color:var(--pos)}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:4px;background:#fff;border:1px solid var(--rule)}
+figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
+.stack{display:grid;gap:22px}
+.open{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 14px;border:1px solid var(--accent);border-radius:6px;background:var(--accent-soft);font-size:.95rem}
+.open b{font-weight:600}
+.open a{font-weight:600}
+ol.steps{margin:0;padding-left:1.3em;display:grid;gap:8px;max-width:66ch}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+td.num{font-family:var(--mono);white-space:nowrap}
+.files{display:flex;flex-wrap:wrap;gap:12px}
+.file{display:inline-flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--accent);border-radius:6px;text-decoration:none;min-width:220px;background:var(--accent-soft)}
+.file b{color:var(--ink);font-weight:600}
+.file small{color:var(--muted);font-family:var(--mono);font-size:.78rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border-top:2px solid var(--rule);padding-top:14px;min-width:0}
+.status{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:3px;margin-bottom:8px;border:1px solid var(--rule);color:var(--muted)}
+.status.done{border-color:var(--pos);color:var(--pos)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.skills ul{margin:0;padding-left:1.1em}
+.fine{font-size:.8rem;color:var(--muted);margin-top:28px}
+@media (max-width:640px){
+  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards,.skills{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:no-preference){a{transition:color .15s}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Finance portfolio</span>
+    <h1>Lara Ziote</h1>
+    <p class="role">MSc Finance graduate with a background in accounting and internal audit. I value companies from their filings, build models that can be checked line by line, and write up what the numbers mean.</p>
+    <div class="contact">
+      <span>The Hague, Netherlands</span>
+      <a href="https://www.linkedin.com/in/lara-ziote" target="_blank" rel="noopener">LinkedIn</a>
+      <span id="mail">laraziote@gmail.com</span>
+    </div>
+    <div class="open">
+      <span><b>Open to entry-level roles</b> in financial analysis, controlling, fund administration and audit · available now</span>
+      <a href="files/Lara_Ziote_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="featured">
+    <span class="eyebrow">Featured project · equity research</span>
+    <h2 id="featured">Ahold Delhaize: valued before its FY2026 results</h2>
+    <p>A segment-based discounted cash flow valuation of Ahold Delhaize built from the company's own filings, with a bottom-up FY2026 prediction, three scenarios, a 10,000-run Monte Carlo simulation and a reverse DCF. After the full-year results in February 2027 I will compare my forecasts with the actual numbers.</p>
+
+    <article class="note">
+      <div class="note-head">
+        <h3>What does a €35.86 share price assume?</h3>
+        <span class="ticker">AD.AS · Euronext Amsterdam · 25 Nov 2026</span>
+      </div>
+      <dl class="strip">
+        <div><dt>Share price</dt><dd>€35.86</dd></div>
+        <div><dt>Implied long-run growth</dt><dd>≈1.4%</dd></div>
+        <div><dt>Base-case value</dt><dd>€42.02</dd></div>
+        <div><dt>Simulated range (80%)</dt><dd>€34 to €49</dd></div>
+      </dl>
+      <div>
+        <p>Ahold Delhaize turns a thin but stable 4% operating margin into a growing stream of cash: free cash flow rose from €1.6bn in 2021 to €2.6bn in 2025. The question is what today's price already assumes. At my 7.4% cost of capital, €35.86 works only if cash flow grows about 1.4% a year forever. At 2% long-run growth, the market is using a cost of capital of about 8.0%.</p>
+        <p>My base case gives €42.02 and the weighted scenarios (30/40/30) €41.71. Across 10,000 simulated combinations of margins, growth, risk premium, capex and currency, the median is €40.94 and 80% of outcomes fall between €33.80 and €49.05. The analyst consensus of €37.40 sits inside that range, so the gap to the price is small next to the uncertainty and comes mostly from the risk premium and long-run assumptions.</p>
+      </div>
+      <figure>
+        <img src="assets/valuation_range.png" alt="Bar chart of value per share: stress test (U.S. price war, not weighted) €20.79, bear €33.75, weighted €41.71, base €42.02, bull €49.26, against a share price of €35.86 and an analyst target of €37.40." width="1600" height="920">
+        <figcaption>Bear and bull sit near the simulation's 10th and 90th percentiles. The stress test is a U.S. price war, shown as a tail risk and not weighted.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/mc_histogram.png" alt="Histogram of 10,000 simulated values per share, centred on a median of €40.94, with 80% of runs between €33.80 and €49.05 and the share price of €35.86 marked." width="1600" height="920" loading="lazy">
+        <figcaption>Monte Carlo: 10,000 valuations with margins, growth, risk premium, terminal growth, capex and currency drawn from ranges.</figcaption>
+      </figure>
+      <div class="stack">
+        <figure>
+          <img src="assets/fcf_history.png" alt="Free cash flow FY2021 to FY2025: €1,618m, €2,188m, €2,425m, €2,545m, €2,600m." width="1600" height="920" loading="lazy">
+          <figcaption>Free cash flow, € million.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/margin_history.png" alt="Underlying operating margin FY2021 to FY2025: 4.41%, 4.29%, 4.07%, 4.04%, 4.04%." width="1600" height="920" loading="lazy">
+          <figcaption>Underlying operating margin.</figcaption>
+        </figure>
+      </div>
+
+      <div>
+        <h3>How I built it</h3>
+        <ol class="steps">
+          <li>Pulled five years of statements and segment data from the tagged (ESEF) annual reports and the Q3 2026 interim report, so every figure traces to a filing.</li>
+          <li>Predicted FY2026 bottom-up: nine reported months plus a Q4 per segment, adjusted for the 53rd week, the dollar rate and the October cyber incident. The result matches guidance on margin and EPS.</li>
+          <li>Forecast the U.S. in dollars and Europe in euros, each with its own growth and margin, and deducted the full cash cost of leases (IFRS 16), not just lease interest.</li>
+          <li>Built the WACC (7.44%) from the 10-year Bund and an industry beta re-levered for leases. The equity risk premium is treated as a published range (4.36% to 5.90%): the base case uses the midpoint, the bear and bull cases its ends.</li>
+          <li>Tested the result with a 10,000-run Monte Carlo in Python that first reproduces the Excel base case, sensitivity tables, a reverse DCF, peers and a check that terminal growth is paid for by reinvestment (implied 14.5% return on new investment vs a 7.4% WACC). 18 automated checks run in the model.</li>
+        </ol>
+      </div>
+
+      <div>
+        <h3>What changed in version 2</h3>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Step</th><th>Value per share</th></tr></thead>
+            <tbody>
+              <tr><td>Version 1 base case (one growth and margin path, one risk premium)</td><td class="num">€49.21</td></tr>
+              <tr><td>Segment forecast with currency and a bottom-up FY2026</td><td class="num">+€0.28</td></tr>
+              <tr><td>Full lease cash cost instead of lease interest only</td><td class="num">−€1.54</td></tr>
+              <tr><td>Risk premium: midpoint of a published range (4.36% to 5.90%) instead of one source</td><td class="num">−€5.92</td></tr>
+              <tr><td><b>Version 2 base case</b></td><td class="num"><b>€42.02</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h3>What I will check in the FY2026 results</h3>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Metric</th><th>My forecast</th><th>Why it matters</th></tr></thead>
+            <tbody>
+              <tr><td>Net sales</td><td class="num">€94.2bn</td><td>Tests my 53-week and Q4 growth assumptions</td></tr>
+              <tr><td>Underlying operating margin</td><td class="num">3.96%</td><td>Below 3.9% would point toward my bear case</td></tr>
+              <tr><td>U.S. / Europe margin</td><td class="num">4.29% / 3.74%</td><td>Shows which segment carries the year</td></tr>
+              <tr><td>Underlying EPS</td><td class="num">€2.70</td><td>Guidance: low single-digit growth from €2.68</td></tr>
+              <tr><td>Free cash flow</td><td class="num">≈ €2.1bn</td><td>Guidance after the October cyber incident</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h3>Files</h3>
+        <div class="files">
+          <a class="file" href="files/Ahold_Delhaize_Equity_Research_Note.pdf" target="_blank" rel="noopener"><b>Research note</b><small>PDF · 6 pages</small></a>
+          <a class="file" href="files/Ahold_Delhaize_DCF.xlsx" target="_blank" rel="noopener"><b>Valuation model</b><small>Excel · 13 sheets, sourced inputs</small></a>
+          <a class="file" href="files/monte_carlo.py" target="_blank" rel="noopener"><b>Monte Carlo script</b><small>Python · reads the model</small></a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="work">
+    <span class="eyebrow">Other work</span>
+    <h2 id="work">Research and analysis</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="status done">Completed · 2026</span>
+        <h3>MSc thesis: shareholder activism and M&amp;A</h3>
+        <p>Tested whether shareholder activism leads to more M&amp;A activity. Built and reconciled a dataset of about 40,000 observations from WRDS and Refinitiv, resolved mismatched company identifiers, and ran the analysis in R. Graded 8/10 at Tilburg University.</p>
+      </div>
+      <div class="card">
+        <span class="status">Starting after the results</span>
+        <h3>Dutch company breakdowns</h3>
+        <p>A series that applies the same model to other Dutch-listed companies, starting with Heineken, Unilever and Philips: one page of figures and one clear finding per company.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <span class="eyebrow">Toolkit</span>
+    <h2 id="skills">Skills</h2>
+    <div class="skills">
+      <div><h3>Finance</h3><ul><li>DCF and comparables valuation</li><li>Financial statement analysis</li><li>IFRS reporting, incl. IFRS 16</li><li>Internal controls and audit cycles</li></ul></div>
+      <div><h3>Data</h3><ul><li>Excel modelling</li><li>R</li><li>WRDS and Refinitiv</li><li>Power BI and Python (in progress)</li></ul></div>
+      <div><h3>Languages</h3><ul><li>Portuguese, native</li><li>English, C2</li><li>Spanish, A2</li><li>Dutch, A1</li></ul></div>
+    </div>
+    <p class="fine">Analysis on this page is personal work for learning and portfolio purposes. It is not investment advice. Company data: Ahold Delhaize annual reports 2021-2025 and Q3 2026 interim report. Market data: MarketScreener and Trading Economics, 25 November 2026.</p>
+  </section>
+</div>
+</body>
+</html>

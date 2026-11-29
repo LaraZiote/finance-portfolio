@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lara Ziote, Finance Portfolio</title>
-<meta name="description" content="Finance portfolio of Lara Ziote, MSc Finance: equity research, valuation and data work.">
+<meta name="description" content="Ahold Delhaize valuation: what does a €35.86 share price assume? A DCF built from the company's filings, with a bottom-up FY2026 forecast and a 10,000-run Monte Carlo.">
+<meta name="author" content="Lara Ziote">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lara Ziote">
+<meta property="og:title" content="Lara Ziote | Finance portfolio">
+<meta property="og:description" content="Ahold Delhaize valuation: what does a €35.86 share price assume? A DCF built from the company's filings, with a bottom-up FY2026 forecast and a 10,000-run Monte Carlo.">
+<meta property="og:url" content="https://laraziote.github.io/finance-portfolio/">
+<meta property="og:image" content="https://laraziote.github.io/finance-portfolio/assets/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Ahold Delhaize: what does a €35.86 share price assume? Implied growth after 2031 about 0.9%, base-case value €42.02, simulated range €34 to €49.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -98,8 +109,8 @@ td.num{font-family:var(--mono);white-space:nowrap}
     <p class="headline">Finance graduate for financial analysis, controlling and audit roles</p>
     <p class="role">I build financial models from company filings and check every figure against its source. MSc Finance from Tilburg University, with a bachelor's in accounting and internal auditing.</p>
     <ul class="proof" aria-label="Highlights">
-      <li><b>60 / 60</b><span>figures in my Ahold Delhaize model tied back to the annual reports</span></li>
-      <li><b>18</b><span>automated checks that flag errors before results are used</span></li>
+      <li><b>16</b><span>cited sources behind my Ahold Delhaize model, from annual reports to market data</span></li>
+      <li><b>19</b><span>automated checks that flag errors before results are used</span></li>
       <li><b>40,000</b><span>records reconciled across two databases for my thesis</span></li>
     </ul>
     <div class="cta">
@@ -122,12 +133,12 @@ td.num{font-family:var(--mono);white-space:nowrap}
       </div>
       <dl class="strip">
         <div><dt>Share price</dt><dd>€35.86</dd></div>
-        <div><dt>Implied long-run growth</dt><dd>≈1.4%</dd></div>
+        <div><dt>Implied growth after 2031</dt><dd>≈0.9%</dd></div>
         <div><dt>Base-case value</dt><dd>€42.02</dd></div>
         <div><dt>Simulated range (80%)</dt><dd>€34 to €49</dd></div>
       </dl>
       <div>
-        <p>Ahold Delhaize earns a thin but stable 4% operating margin, yet its free cash flow rose from €1.6bn in 2021 to €2.6bn in 2025. The question is what today's price already assumes. At my 7.4% cost of capital, €35.86 works only if cash flow grows about 1.4% a year forever. At 2% long-run growth, the market is using a cost of capital of about 8.0%.</p>
+        <p>Ahold Delhaize earns a thin but stable 4% operating margin, yet its free cash flow rose from €1.6bn in 2021 to €2.6bn in 2025. The question is what today's price already assumes. Even if my five-year forecast holds, €35.86 works at my 7.4% cost of capital only if cash flow grows about 0.9% a year after 2031. At 2% long-run growth, the market is using a cost of capital of about 8.3%.</p>
         <p>My base case gives €42.02 and the weighted scenarios (30/40/30) €41.71. Across 10,000 simulated combinations of margins, growth, risk premium, capex and currency, the median is €40.94 and 80% of outcomes fall between €33.80 and €49.05. The analyst consensus of €37.40 sits inside that range, so the gap to the price is small next to the uncertainty and comes mostly from the risk premium and long-run assumptions.</p>
       </div>
       <figure>
@@ -155,8 +166,8 @@ td.num{font-family:var(--mono);white-space:nowrap}
           <li>Pulled five years of statements and segment data from the tagged (ESEF) annual reports and the Q3 2026 interim report, so every historical figure traces to a filing.</li>
           <li>Predicted FY2026 bottom-up: nine reported months plus a Q4 per segment, adjusted for the 53rd week, the dollar rate and the October cyber incident. The result matches guidance on margin and EPS.</li>
           <li>Forecast the U.S. in dollars and Europe in euros, each with its own growth and margin, and deducted the full cash cost of leases (IFRS 16) instead of lease interest only.</li>
-          <li>Built the WACC (7.44%) from the 10-year Bund and an industry beta re-levered for leases. The equity risk premium is treated as a published range (4.36% to 5.90%): the base case uses the midpoint, the bear and bull cases its ends.</li>
-          <li>Tested the result with sensitivity tables, a reverse DCF, peers and a 10,000-run Monte Carlo in Python, which first reproduces the Excel base case. A separate check confirms that terminal growth is paid for by reinvestment (implied 14.5% return on new investment vs a 7.4% WACC). In total, 18 automated checks run in the model.</li>
+          <li>Built the WACC (7.44%) from the 10-year Bund and an industry beta re-levered with leases counted as debt, a conservative choice since the cash flows are already after rent. The equity risk premium is treated as a published range (4.36% to 5.90%): the base case uses the midpoint, the bear and bull cases its ends.</li>
+          <li>Tested the result with sensitivity tables, a reverse DCF that solves the full model for the share price, peers and a 10,000-run Monte Carlo in Python, which first reproduces the Excel base case. A separate check confirms that terminal growth is paid for by reinvestment (implied 14.5% return on new investment vs a 7.4% WACC). In total, 19 automated checks run in the model.</li>
         </ol>
       </div>
 
@@ -225,10 +236,10 @@ td.num{font-family:var(--mono);white-space:nowrap}
     <h2 id="skills">Skills</h2>
     <div class="skills">
       <div><h3>Finance</h3><ul><li>DCF and comparables valuation</li><li>Financial statement analysis</li><li>IFRS reporting, incl. IFRS 16</li><li>Internal controls and audit cycles</li></ul></div>
-      <div><h3>Data</h3><ul><li>Excel modelling</li><li>R</li><li>WRDS and Refinitiv</li><li>Power BI and Python (in progress)</li></ul></div>
+      <div><h3>Data</h3><ul><li>Excel modelling</li><li>R</li><li>WRDS and Refinitiv</li><li>Python (basic), Power BI (learning)</li></ul></div>
       <div><h3>Languages</h3><ul><li>Portuguese, native</li><li>English, C2</li><li>Spanish, A2</li><li>Dutch, A1</li></ul></div>
     </div>
-    <p class="fine">Analysis on this page is personal work for learning and portfolio purposes. It is not investment advice. Company data: Ahold Delhaize annual reports 2021-2025 and Q3 2026 interim report. Market data: MarketScreener and Trading Economics, 25 November 2026.</p>
+    <p class="fine">Analysis on this page is personal work for learning and portfolio purposes. It is not investment advice. Company data: Ahold Delhaize annual reports 2021-2025 and Q3 2026 interim report. Market data: MarketScreener (price, consensus and peers) and Trading Economics (10-year Bund), 25 November 2026. Equity risk premium: Damodaran Online (January 2026) and Forvis Mazars (30 June 2026).</p>
   </section>
 </div>
 </body>
